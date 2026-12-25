@@ -1,0 +1,6 @@
+# pane-swap-csv (lantern-io-crypt) local ignores
+.vscode/
+coverage/
+.direnv/
+*.tar.gz
+.env
