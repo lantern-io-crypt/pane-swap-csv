@@ -1,0 +1,1 @@
+Fetches nginx and tmux pane swap usage telemetry from an HTTP endpoint, sorts rows into CSV format, and commits output via atomic temp file rename.
